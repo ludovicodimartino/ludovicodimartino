@@ -1,8 +1,7 @@
 # 👋 Hi, I'm Ludovico Di Martino
 
-🎓 **Computer Engineer**  
-🚀 **Passionate about Data Engineering and Web Development**  
-🎨 **Creative technologist who loves building unique and impactful projects**
+- **Computer Engineer**  
+- **Passionate about Data Engineering and Web Development**
 
 ## About Me
 
